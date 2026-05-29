@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maksym Kuzmenko | Portfolio</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Особистий сайт-портфоліо Максима Кузьменко (allmaxdreams). Розробка сучасних, швидких та інтерактивних вебдодатків з преміальним дизайном.">
+    <meta name="author" content="Maksym Kuzmenko">
+    
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Ambient Background Glows -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>allmaxdreams<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#about" class="nav-link">Про мене</a></li>
+                    <li><a href="#skills" class="nav-link">Навички</a></li>
+                    <li><a href="#projects" class="nav-link">Проєкти</a></li>
+                    <li><a href="#contact" class="nav-link">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-outline" id="header-cta-btn">Написати мені</a>
+            </div>
+
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">Доступний для нових проєктів</div>
+                    <h1 class="hero-title fade-in">
+                        Привіт, я <span class="text-gradient">Максим</span>
+                    </h1>
+                    <h2 class="hero-subtitle fade-in">
+                        Створюю преміальні цифрові інтерфейси
+                    </h2>
+                    <p class="hero-description fade-in">
+                        Я веб-розробник та дизайнер. Спеціалізуюся на створенні швидких, інтерактивних та візуально вражаючих вебсайтів, які допомагають бізнесу виділятися.
+                    </p>
+                    <div class="hero-actions fade-in">
+                        <a href="#projects" class="btn btn-primary" id="hero-primary-btn">
+                            <span>Переглянути роботи</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#about" class="btn btn-secondary" id="hero-secondary-btn">Дізнатись більше</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="visual-card-wrapper">
+                        <div class="visual-card">
+                            <div class="card-header">
+                                <div class="dot red"></div>
+                                <div class="dot yellow"></div>
+                                <div class="dot green"></div>
+                            </div>
+                            <div class="card-body">
+                                <span class="code-keyword">const</span> <span class="code-variable">developer</span> = {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;name: <span class="code-string">'Maksym'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;skills: [<span class="code-string">'Frontend'</span>, <span class="code-string">'UX/UI'</span>, <span class="code-string">'Clean Code'</span>],<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;passionate: <span class="code-boolean">true</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;motto: <span class="code-string">'Make it simple but significant'</span><br>
+                                };
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Про мене</span>
+                    <h2 class="section-title">Хто я та чим займаюся</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text scroll-reveal">
+                        <p>
+                            Я захоплююся перетворенням складних ідей на прості, естетичні та інтуїтивно зрозумілі веб-інтерфейси. Моя мета — не просто написати код, а створити повноцінний цифровий досвід для користувача.
+                        </p>
+                        <p>
+                            Приділяю велику увагу деталям: від плавності мікроанімацій до оптимізації швидкості завантаження сторінок та чистоти коду. Завжди відкритий до нових технологій та нестандартних рішень.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Увага до деталей</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">Clean</span>
+                                <span class="stat-label">Структурований код</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">Modern</span>
+                                <span class="stat-label">Естетика та UX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-cards scroll-reveal">
+                        <div class="about-card">
+                            <div class="card-icon"><i data-lucide="code-2"></i></div>
+                            <h3>Frontend Розробка</h3>
+                            <p>Створення сучасних адаптивних інтерфейсів з використанням найкращих практик написання HTML, CSS та JS.</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="card-icon"><i data-lucide="palette"></i></div>
+                            <h3>UX/UI Дизайн</h3>
+                            <p>Проектування зручних користувацьких інтерфейсів, підбір гармонійних кольорів та типографіки.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Технології</span>
+                    <h2 class="section-title">Мій стек та інструменти</h2>
+                </div>
+                <div class="skills-grid scroll-reveal">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skills-list">
+                            <div class="skill-tag"><i data-lucide="file-code"></i> HTML5</div>
+                            <div class="skill-tag"><i data-lucide="braces"></i> CSS3 / SCSS</div>
+                            <div class="skill-tag"><i data-lucide="code"></i> JavaScript (ES6+)</div>
+                            <div class="skill-tag"><i data-lucide="rocket"></i> React.js (перспективно)</div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Дизайн & Робота</h3>
+                        <div class="skills-list">
+                            <div class="skill-tag"><i data-lucide="figma"></i> Figma</div>
+                            <div class="skill-tag"><i data-lucide="git-branch"></i> Git / GitHub</div>
+                            <div class="skill-tag"><i data-lucide="layout"></i> Responsive Design</div>
+                            <div class="skill-tag"><i data-lucide="zap"></i> Web Performance</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Портфоліо</span>
+                    <h2 class="section-title">Вибрані проєкти</h2>
+                </div>
+                <div class="projects-grid scroll-reveal">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image-placeholder p-grad-1">
+                            <i data-lucide="layout-template"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Premium Landing Page</h3>
+                            <p>Лендинг для продукту з ефектом гласморфізму, плавними анімаціями та повною адаптивністю під мобільні екрани.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="#" class="project-link">
+                                <span>Читати більше</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image-placeholder p-grad-2">
+                            <i data-lucide="shopping-bag"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-Commerce Concept</h3>
+                            <p>Концепт інтернет-магазину з інтерактивним кошиком, фільтрацією товарів на JS та оптимізованим часом завантаження.</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS Grid</span>
+                                <span>JS ES6</span>
+                            </div>
+                            <a href="#" class="project-link">
+                                <span>Читати більше</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image-placeholder p-grad-3">
+                            <i data-lucide="sparkles"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Interactive Portfolio</h3>
+                            <p>Даний сайт-портфоліо з темним дизайном, 3D-інтерактивними елементами та налаштованим CI/CD на Netlify.</p>
+                            <div class="project-tech">
+                                <span>Vanilla HTML/CSS</span>
+                                <span>JS WebGL/CSS3D</span>
+                                <span>Netlify</span>
+                            </div>
+                            <a href="#" class="project-link">
+                                <span>Читати більше</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info scroll-reveal">
+                        <span class="section-tag">Контакти</span>
+                        <h2 class="section-title">Давайте створимо щось чудове разом!</h2>
+                        <p class="contact-text">
+                            Я завжди відкритий до обговорення нових проєктів, цікавих ідей чи просто професійного спілкування. Напишіть мені, і я відповім якомога швидше.
+                        </p>
+                        <div class="contact-details">
+                            <a href="mailto:max.kuzmenko@gmail.com" class="contact-detail-item">
+                                <div class="detail-icon"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <span class="detail-label">Напишіть на Email</span>
+                                    <span class="detail-value">max.kuzmenko@gmail.com</span>
+                                </div>
+                            </a>
+                            <a href="https://github.com/allmaxdreams" target="_blank" rel="noopener noreferrer" class="contact-detail-item">
+                                <div class="detail-icon"><i data-lucide="github"></i></div>
+                                <div>
+                                    <span class="detail-label">Перегляньте мій GitHub</span>
+                                    <span class="detail-value">github.com/allmaxdreams</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper scroll-reveal">
+                        <form id="contact-form" class="contact-form" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Ваше ім'я</label>
+                                <input type="text" id="name" name="name" required placeholder="Іван Іванов">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Ваш Email</label>
+                                <input type="email" id="email" name="email" required placeholder="name@domain.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Повідомлення</label>
+                                <textarea id="message" name="message" required rows="5" placeholder="Привіт! Хотів би обговорити проєкт..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full" id="submit-btn">
+                                <span>Надіслати повідомлення</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-accent">&lt;</span>allmaxdreams<span class="logo-accent"> /&gt;</span>
+                </a>
+                <p>Елегантний дизайн та професійна розробка.</p>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Maksym Kuzmenko. Всі права захищені.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/allmaxdreams" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+                    <a href="mailto:max.kuzmenko@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
