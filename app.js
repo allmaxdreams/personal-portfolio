@@ -92,6 +92,68 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==========================================================================
+    // METRICS COUNT-UP ANIMATION
+    // ==========================================================================
+    const animateCounters = () => {
+        const duration = 2500; // 2.5 seconds for animation
+
+        // Standard numerical counters (e.g. Reach)
+        const counters = document.querySelectorAll('.counter');
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const startTime = performance.now();
+
+            const updateValue = (currentTime) => {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                
+                // Ease out cubic
+                const ease = 1 - Math.pow(1 - progress, 3);
+                const currentVal = Math.floor(ease * target);
+
+                if (currentVal >= 1000000) {
+                    counter.innerText = (currentVal / 1000000).toFixed(1) + 'M+';
+                } else if (currentVal >= 1000) {
+                    counter.innerText = (currentVal / 1000).toFixed(0) + 'k+';
+                } else {
+                    counter.innerText = currentVal + '+';
+                }
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateValue);
+                }
+            };
+            requestAnimationFrame(updateValue);
+        });
+
+        // Percentage counters (e.g. Engagement)
+        const percentageCounters = document.querySelectorAll('.counter-pct');
+        percentageCounters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const startTime = performance.now();
+
+            const updateValue = (currentTime) => {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                
+                // Ease out cubic
+                const ease = 1 - Math.pow(1 - progress, 3);
+                const currentVal = Math.floor(ease * target);
+
+                counter.innerText = '+' + currentVal + '%';
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateValue);
+                }
+            };
+            requestAnimationFrame(updateValue);
+        });
+    };
+
+    // Trigger counters after a small initial load delay
+    setTimeout(animateCounters, 300);
+
+    // ==========================================================================
     // CONTACT FORM HANDLING
     // ==========================================================================
     const contactForm = document.getElementById('contact-form');
@@ -112,7 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => {
                 // Success feedback
                 formStatus.className = 'form-status success';
-                formStatus.innerText = 'Дякую! Ваше повідомлення успішно надіслано. Я зв\'яжуся з вами найближчим часом.';
+                formStatus.innerText = 'Дякую! Ваш запит успішно надіслано. Я зв\'яжуся з вами найближчим часом.';
                 
                 // Clear form
                 contactForm.reset();

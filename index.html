@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maksym Kuzmenko | Portfolio</title>
+    <title>Максим Кузьменко | Комунікаційний стратег</title>
     <!-- Meta tags for SEO -->
-    <meta name="description" content="Особистий сайт-портфоліо Максима Кузьменко (allmaxdreams). Розробка сучасних, швидких та інтерактивних вебдодатків з преміальним дизайном.">
+    <meta name="description" content="Портфоліо Максима Кузьменко (allmaxdreams). Розробка та впровадження ефективних комунікаційних стратегій, PR-кампаній та управління репутацією для брендів.">
     <meta name="author" content="Maksym Kuzmenko">
     
     <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
@@ -34,15 +34,15 @@
             
             <nav class="main-nav" id="main-nav">
                 <ul>
-                    <li><a href="#about" class="nav-link">Про мене</a></li>
-                    <li><a href="#skills" class="nav-link">Навички</a></li>
-                    <li><a href="#projects" class="nav-link">Проєкти</a></li>
+                    <li><a href="#about" class="nav-link">Мій підхід</a></li>
+                    <li><a href="#skills" class="nav-link">Експертиза</a></li>
+                    <li><a href="#projects" class="nav-link">Кейси</a></li>
                     <li><a href="#contact" class="nav-link">Контакти</a></li>
                 </ul>
             </nav>
 
             <div class="header-cta">
-                <a href="#contact" class="btn btn-outline" id="header-cta-btn">Написати мені</a>
+                <a href="#contact" class="btn btn-outline" id="header-cta-btn">Обговорити проєкт</a>
             </div>
 
             <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle menu">
@@ -56,39 +56,58 @@
         <section class="hero-section" id="hero">
             <div class="container hero-container">
                 <div class="hero-content">
-                    <div class="badge fade-in">Доступний для нових проєктів</div>
+                    <div class="badge fade-in">Будую бренди, які говорять самі за себе</div>
                     <h1 class="hero-title fade-in">
                         Привіт, я <span class="text-gradient">Максим</span>
                     </h1>
                     <h2 class="hero-subtitle fade-in">
-                        Створюю преміальні цифрові інтерфейси
+                        Комунікаційний стратег & бренд-консультант
                     </h2>
                     <p class="hero-description fade-in">
-                        Я веб-розробник та дизайнер. Спеціалізуюся на створенні швидких, інтерактивних та візуально вражаючих вебсайтів, які допомагають бізнесу виділятися.
+                        Допомагаю бізнесу знаходити свій голос, будувати міцні зв'язки з аудиторією та створювати ефективні комунікаційні стратегії, які приносять реальні результати для репутації та продажів.
                     </p>
                     <div class="hero-actions fade-in">
                         <a href="#projects" class="btn btn-primary" id="hero-primary-btn">
-                            <span>Переглянути роботи</span>
+                            <span>Дивитись кейси</span>
                             <i data-lucide="arrow-right"></i>
                         </a>
-                        <a href="#about" class="btn btn-secondary" id="hero-secondary-btn">Дізнатись більше</a>
+                        <a href="#about" class="btn btn-secondary" id="hero-secondary-btn">Мій підхід</a>
                     </div>
                 </div>
                 <div class="hero-visual fade-in">
                     <div class="visual-card-wrapper">
-                        <div class="visual-card">
+                        <!-- Dashboard Visual Card -->
+                        <div class="visual-card status-dashboard">
                             <div class="card-header">
-                                <div class="dot red"></div>
-                                <div class="dot yellow"></div>
-                                <div class="dot green"></div>
+                                <span class="dashboard-title"><i data-lucide="bar-chart-3"></i> Campaign Analytics</span>
+                                <div class="dot-group">
+                                    <div class="dot red"></div>
+                                    <div class="dot yellow"></div>
+                                    <div class="dot green"></div>
+                                </div>
                             </div>
                             <div class="card-body">
-                                <span class="code-keyword">const</span> <span class="code-variable">developer</span> = {<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;name: <span class="code-string">'Maksym'</span>,<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;skills: [<span class="code-string">'Frontend'</span>, <span class="code-string">'UX/UI'</span>, <span class="code-string">'Clean Code'</span>],<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;passionate: <span class="code-boolean">true</span>,<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;motto: <span class="code-string">'Make it simple but significant'</span><br>
-                                };
+                                <div class="metric-group">
+                                    <div class="metric-item">
+                                        <span class="m-label">Охоплення (Reach)</span>
+                                        <span class="m-val counter" data-target="1200000">0</span>
+                                    </div>
+                                    <div class="metric-item">
+                                        <span class="m-label">Залученість (Engagement)</span>
+                                        <span class="m-val text-cyan counter-pct" data-target="248">0%</span>
+                                    </div>
+                                </div>
+                                <div class="dashboard-divider"></div>
+                                <div class="chart-mockup">
+                                    <span class="chart-label">Медіа-присутність (SOV)</span>
+                                    <div class="progress-bar-wrapper">
+                                        <div class="progress-bar-fill" style="width: 78%;"></div>
+                                    </div>
+                                    <div class="chart-stats">
+                                        <span>78% Тон нейтрально-позитивний</span>
+                                        <span class="trend-up"><i data-lucide="trending-up"></i> +15%</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -100,42 +119,42 @@
         <section class="about-section" id="about">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Про мене</span>
-                    <h2 class="section-title">Хто я та чим займаюся</h2>
+                    <span class="section-tag">Мій підхід</span>
+                    <h2 class="section-title">Стратегія, яка працює на репутацію</h2>
                 </div>
                 <div class="about-grid">
                     <div class="about-text scroll-reveal">
                         <p>
-                            Я захоплююся перетворенням складних ідей на прості, естетичні та інтуїтивно зрозумілі веб-інтерфейси. Моя мета — не просто написати код, а створити повноцінний цифровий досвід для користувача.
+                            Комунікація — це не просто красиві слова чи публікації. Це перш за все стратегічний інструмент досягнення бізнес-цілей. Я аналізую вашу аудиторію, конкурентів та ринок, щоб створити чітку дорожню карту.
                         </p>
                         <p>
-                            Приділяю велику увагу деталям: від плавності мікроанімацій до оптимізації швидкості завантаження сторінок та чистоти коду. Завжди відкритий до нових технологій та нестандартних рішень.
+                            Приділяю велику увагу деталям: від розробки унікального голосу бренду (Tone of Voice) до підготовки антикризових планів реагування, які захищають ваш бізнес від інформаційних загроз.
                         </p>
                         <div class="about-stats">
                             <div class="stat-item">
-                                <span class="stat-num">100%</span>
-                                <span class="stat-label">Увага до деталей</span>
+                                <span class="stat-num">7+ років</span>
+                                <span class="stat-label">Досвіду в PR & маркетингу</span>
                             </div>
                             <div class="stat-item">
-                                <span class="stat-num">Clean</span>
-                                <span class="stat-label">Структурований код</span>
+                                <span class="stat-num">30+</span>
+                                <span class="stat-label">Реалізованих стратегій</span>
                             </div>
                             <div class="stat-item">
-                                <span class="stat-num">Modern</span>
-                                <span class="stat-label">Естетика та UX</span>
+                                <span class="stat-num">98%</span>
+                                <span class="stat-label">Задоволених клієнтів</span>
                             </div>
                         </div>
                     </div>
                     <div class="about-cards scroll-reveal">
                         <div class="about-card">
-                            <div class="card-icon"><i data-lucide="code-2"></i></div>
-                            <h3>Frontend Розробка</h3>
-                            <p>Створення сучасних адаптивних інтерфейсів з використанням найкращих практик написання HTML, CSS та JS.</p>
+                            <div class="card-icon"><i data-lucide="megaphone"></i></div>
+                            <h3>Комунікаційна стратегія</h3>
+                            <p>Розробка позиціонування, Tone of Voice, визначення ключових каналів зв'язку та планування кампаній.</p>
                         </div>
                         <div class="about-card">
-                            <div class="card-icon"><i data-lucide="palette"></i></div>
-                            <h3>UX/UI Дизайн</h3>
-                            <p>Проектування зручних користувацьких інтерфейсів, підбір гармонійних кольорів та типографіки.</p>
+                            <div class="card-icon"><i data-lucide="shield-alert"></i></div>
+                            <h3>Кризові комунікації</h3>
+                            <p>Підготовка планів реагування на кризи, захист репутації та оперативний супровід у кризових ситуаціях.</p>
                         </div>
                     </div>
                 </div>
@@ -146,26 +165,26 @@
         <section class="skills-section" id="skills">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Технології</span>
-                    <h2 class="section-title">Мій стек та інструменти</h2>
+                    <span class="section-tag">Експертиза</span>
+                    <h2 class="section-title">Чим я можу допомогти</h2>
                 </div>
                 <div class="skills-grid scroll-reveal">
                     <div class="skill-category">
-                        <h3>Frontend</h3>
+                        <h3>Стратегія & PR</h3>
                         <div class="skills-list">
-                            <div class="skill-tag"><i data-lucide="file-code"></i> HTML5</div>
-                            <div class="skill-tag"><i data-lucide="braces"></i> CSS3 / SCSS</div>
-                            <div class="skill-tag"><i data-lucide="code"></i> JavaScript (ES6+)</div>
-                            <div class="skill-tag"><i data-lucide="rocket"></i> React.js (перспективно)</div>
+                            <div class="skill-tag"><i data-lucide="target"></i> Бренд-позиціонування</div>
+                            <div class="skill-tag"><i data-lucide="users"></i> Зв'язки зі ЗМІ (Media Relations)</div>
+                            <div class="skill-tag"><i data-lucide="message-square"></i> Внутрішні комунікації</div>
+                            <div class="skill-tag"><i data-lucide="award"></i> Employer Branding</div>
                         </div>
                     </div>
                     <div class="skill-category">
-                        <h3>Дизайн & Робота</h3>
+                        <h3>Аналітика & Інструменти</h3>
                         <div class="skills-list">
-                            <div class="skill-tag"><i data-lucide="figma"></i> Figma</div>
-                            <div class="skill-tag"><i data-lucide="git-branch"></i> Git / GitHub</div>
-                            <div class="skill-tag"><i data-lucide="layout"></i> Responsive Design</div>
-                            <div class="skill-tag"><i data-lucide="zap"></i> Web Performance</div>
+                            <div class="skill-tag"><i data-lucide="line-chart"></i> Медіа-моніторинг & SOV</div>
+                            <div class="skill-tag"><i data-lucide="user-check"></i> Аудит цільової аудиторії</div>
+                            <div class="skill-tag"><i data-lucide="feather"></i> Копірайтинг & Storytelling</div>
+                            <div class="skill-tag"><i data-lucide="zap"></i> Маркетинг впливу (Influencer PR)</div>
                         </div>
                     </div>
                 </div>
@@ -176,65 +195,65 @@
         <section class="projects-section" id="projects">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Портфоліо</span>
+                    <span class="section-tag">Кейси</span>
                     <h2 class="section-title">Вибрані проєкти</h2>
                 </div>
                 <div class="projects-grid scroll-reveal">
-                    <!-- Project 1 -->
+                    <!-- Case 1 -->
                     <article class="project-card">
                         <div class="project-image-placeholder p-grad-1">
-                            <i data-lucide="layout-template"></i>
+                            <i data-lucide="rocket"></i>
                         </div>
                         <div class="project-content">
-                            <h3>Premium Landing Page</h3>
-                            <p>Лендинг для продукту з ефектом гласморфізму, плавними анімаціями та повною адаптивністю під мобільні екрани.</p>
+                            <h3>Репозиціонування Tech-бренду</h3>
+                            <p>Розробка та впровадження нової комунікаційної стратегії для IT-продукту. Збільшено кількість згадок у цільових ЗМІ на 45% та підвищено лояльність клієнтів.</p>
                             <div class="project-tech">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
+                                <span>Бренд-стратегія</span>
+                                <span>PR-кампанія</span>
+                                <span>Media Relations</span>
                             </div>
                             <a href="#" class="project-link">
-                                <span>Читати більше</span>
+                                <span>Читати кейс</span>
                                 <i data-lucide="arrow-up-right"></i>
                             </a>
                         </div>
                     </article>
 
-                    <!-- Project 2 -->
+                    <!-- Case 2 -->
                     <article class="project-card">
                         <div class="project-image-placeholder p-grad-2">
-                            <i data-lucide="shopping-bag"></i>
+                            <i data-lucide="shield-check"></i>
                         </div>
                         <div class="project-content">
-                            <h3>E-Commerce Concept</h3>
-                            <p>Концепт інтернет-магазину з інтерактивним кошиком, фільтрацією товарів на JS та оптимізованим часом завантаження.</p>
+                            <h3>Антикризовий PR для ритейлу</h3>
+                            <p>Нівелювання репутаційної кризи великої торгової мережі під час форс-мажору. Зміна негативного тону згадок на нейтральний у 90% медіа-джерел.</p>
                             <div class="project-tech">
-                                <span>HTML5</span>
-                                <span>CSS Grid</span>
-                                <span>JS ES6</span>
+                                <span>Кризові комунікації</span>
+                                <span>Антикризовий штаб</span>
+                                <span>GR</span>
                             </div>
                             <a href="#" class="project-link">
-                                <span>Читати більше</span>
+                                <span>Читати кейс</span>
                                 <i data-lucide="arrow-up-right"></i>
                             </a>
                         </div>
                     </article>
 
-                    <!-- Project 3 -->
+                    <!-- Case 3 -->
                     <article class="project-card">
                         <div class="project-image-placeholder p-grad-3">
-                            <i data-lucide="sparkles"></i>
+                            <i data-lucide="users-2"></i>
                         </div>
                         <div class="project-content">
-                            <h3>Interactive Portfolio</h3>
-                            <p>Даний сайт-портфоліо з темним дизайном, 3D-інтерактивними елементами та налаштованим CI/CD на Netlify.</p>
+                            <h3>Інтегрована Influencer-кампанія</h3>
+                            <p>Запуск фінтех-продукту на українському ринку через об'єднання спецпроєктів у медіа, лідерів думок (блогерів) та вірусного маркетингу в соцмережах.</p>
                             <div class="project-tech">
-                                <span>Vanilla HTML/CSS</span>
-                                <span>JS WebGL/CSS3D</span>
-                                <span>Netlify</span>
+                                <span>Influencer PR</span>
+                                <span>SMM-стратегія</span>
+                                <span>Контент-маркетинг</span>
                             </div>
                             <a href="#" class="project-link">
-                                <span>Читати більше</span>
+                                <span>Читати кейс</span>
                                 <i data-lucide="arrow-up-right"></i>
                             </a>
                         </div>
@@ -249,9 +268,9 @@
                 <div class="contact-grid">
                     <div class="contact-info scroll-reveal">
                         <span class="section-tag">Контакти</span>
-                        <h2 class="section-title">Давайте створимо щось чудове разом!</h2>
+                        <h2 class="section-title">Давайте почнемо діалог!</h2>
                         <p class="contact-text">
-                            Я завжди відкритий до обговорення нових проєктів, цікавих ідей чи просто професійного спілкування. Напишіть мені, і я відповім якомога швидше.
+                            Маєте запит на розробку стратегії, PR-супровід чи потребуєте консультації щодо бренду? Напишіть мені, і я запропоную оптимальний план дій.
                         </p>
                         <div class="contact-details">
                             <a href="mailto:max.kuzmenko@gmail.com" class="contact-detail-item">
@@ -264,7 +283,7 @@
                             <a href="https://github.com/allmaxdreams" target="_blank" rel="noopener noreferrer" class="contact-detail-item">
                                 <div class="detail-icon"><i data-lucide="github"></i></div>
                                 <div>
-                                    <span class="detail-label">Перегляньте мій GitHub</span>
+                                    <span class="detail-label">Мій профіль GitHub</span>
                                     <span class="detail-value">github.com/allmaxdreams</span>
                                 </div>
                             </a>
@@ -274,19 +293,19 @@
                     <div class="contact-form-wrapper scroll-reveal">
                         <form id="contact-form" class="contact-form" action="#" method="POST">
                             <div class="form-group">
-                                <label for="name">Ваше ім'я</label>
-                                <input type="text" id="name" name="name" required placeholder="Іван Іванов">
+                                <label for="name">Ваше ім'я / Компанія</label>
+                                <input type="text" id="name" name="name" required placeholder="Іван Іванов або Назва компанії">
                             </div>
                             <div class="form-group">
                                 <label for="email">Ваш Email</label>
                                 <input type="email" id="email" name="email" required placeholder="name@domain.com">
                             </div>
                             <div class="form-group">
-                                <label for="message">Повідомлення</label>
-                                <textarea id="message" name="message" required rows="5" placeholder="Привіт! Хотів би обговорити проєкт..."></textarea>
+                                <label for="message">Який проєкт чи запит ви хочете обговорити?</label>
+                                <textarea id="message" name="message" required rows="5" placeholder="Опишіть завдання (наприклад, PR-супровід, антикризова стратегія або консультація)..."></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary w-full" id="submit-btn">
-                                <span>Надіслати повідомлення</span>
+                                <span>Надіслати запит</span>
                                 <i data-lucide="send"></i>
                             </button>
                             <div class="form-status" id="form-status"></div>
@@ -304,10 +323,10 @@
                 <a href="#" class="logo">
                     <span class="logo-accent">&lt;</span>allmaxdreams<span class="logo-accent"> /&gt;</span>
                 </a>
-                <p>Елегантний дизайн та професійна розробка.</p>
+                <p>Стратегічні комунікації для стійкого розвитку брендів.</p>
             </div>
             <div class="footer-bottom">
-                <p class="copyright">&copy; 2026 Maksym Kuzmenko. Всі права захищені.</p>
+                <p class="copyright">&copy; 2026 Максим Кузьменко. Всі права захищені.</p>
                 <div class="footer-socials">
                     <a href="https://github.com/allmaxdreams" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
                     <a href="mailto:max.kuzmenko@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
